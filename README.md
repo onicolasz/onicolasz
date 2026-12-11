@@ -4,7 +4,6 @@
 #### 👨‍💻 CTO/Tech Lead at DKW System
 #### 🎓 I have a degree in IT from the IFSUL.
 #### 🎓 Now, I am studying Systems Analysis and Development in UNISINOS
-#### 💞 I’m love games, computer and sports.
 
 [![](https://img.shields.io/badge/LinkedIn-NicolasBarros-blue)](https://www.linkedin.com/in/nicolas-barros-de-souza-06b315124) [![](https://img.shields.io/badge/mail-nicolasbarrosdesouza%gmail.com-red)](mailto:nicolasbarrosdesouza@gmail.com)
 
